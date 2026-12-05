@@ -1,55 +1,40 @@
-### 👋 Hi, I'm Ansel – a Product-Focused Data Scientist | Experimentation Strategist | MLOps Builder | Generative AI Practitioner
+### Hi, I'm Ansel 👋
 
-Bent on driving self-growth and delivering business value through data-driven and scalable machine learning systems.
-
-I thrive at the intersection of data, product, and impact — building systems that not only predict, but perform and scale.
+Senior Data Scientist building end-to-end machine learning for global e-commerce: from the model, to the MLOps loop that keeps it right after it ships, to the AI agents people use to act on it. I care less about a better offline score and more about whether a model should change, and whether the people relying on it can trust the answer.
 
 ---
 
-### 🚀 What I Do
+### 🔭 Selected projects
 
-💡 **Product Experimentation & Causal Inference**  
-Design and evaluate A/B tests, uplift models, and causal frameworks to measure the true impact of product features and marketing campaigns.
+The first four run end to end on a laptop with synthetic data, with every design decision written up as an ADR and its evidence.
 
-⚙️ **MLOps & Automation**  
-Build retrainable ML pipelines with Vertex AI and GitHub Actions. Integrate drift detection, monitoring, and daily prediction pipelines into production.
-
-🧠 **Applied Generative AI**  
-Build GenAI-powered search recommendations, automated content generation, and BI assistants — including multi-agent systems developed with GCP ADK and AWS AgentCore — deployed across cloud platforms to support global marketing, analytics, and product operations.  
-
-
----
-
-### 🛠️ Tools & Technologies
-
-`Python` `SQL` `GCP (BigQuery, Vertex AI)` `AWS (Athena, Sagemaker)` `CI/CD (GitHub Actions)` `AI Agent(GCP ADK, AWS AgentCore)`
-`MLOps` `A/B Testing` `Causal Inference` `Generative AI (LLM, RAG)`  
-`GA4` `Tableau` `Looker Studio` `Customer Segmentation` `Product Experimentation` `Product Recommendation`
-
+| Project | What it shows |
+|---|---|
+| [**high-propensity-prediction**](https://github.com/ansel-lin-global/high-propensity-prediction) | A purchase-propensity model and its MLOps loop: drift as calibrated evidence, a retrain trigger tuned by backtest, champion/challenger promotion with human approval, read-only MCP tools for agents. |
+| [**campaign-audience-agent**](https://github.com/ansel-lin-global/campaign-audience-agent) | A LangGraph agent that turns a marketer's campaign brief into sized, sendable audiences: parallel hypothesis sources, agent-to-agent negotiation with a text-to-SQL agent, human-in-the-loop refinement. |
+| [**email-uplift-model**](https://github.com/ansel-lin-global/email-uplift-model) | Uplift modeling that knows when not to trust itself: S/T/X/DR/R learners and a causal forest, a calibrated signal test for sparse outcomes, and a gate that says "send to all", "send to none" or "this test can't tell". |
+| [**cross-sell-recommender**](https://github.com/ansel-lin-global/cross-sell-recommender) | Item-based collaborative filtering in SQL for cross-category recommendations, an offline backtest that doesn't reward popularity, and quasi-experiments to judge it without a randomized test. |
+| [**growth_experiment_copilot**](https://github.com/ansel-lin-global/growth_experiment_copilot) | An AI copilot for A/B test design and analysis. The statistics are deterministic Python; the LLM only plans and explains. |
+| [**synthetic-control-toolkit**](https://github.com/ansel-lin-global/synthetic-control-toolkit) | Augmented synthetic control with covariate balancing and placebo tests, for measuring impact when an A/B test isn't possible. |
 
 ---
 
-### 🌍 A Bit About Me
+### 🛠️ What I work with
 
-- Currently building machine learning systems at ASUS, powering data products across 40+ global e-commerce sites  
-- Designed and deployed our team’s first scalable MLOps framework, including automated retraining, drift detection, and CI/CD pipelines  
-- Build AI Agents on both GCP ADK and AWS AgentCore, enabling BI automation and natural-language insights for internal teams  
-- Partner closely with PM, CRM, and marketing teams to translate business objectives into end-to-end ML and analytics solutions  
-- Passionate about using data to tell stories, validate decisions, and build products that scale globally  
-
----
-
-### 📚 Featured Work
-
-I document my work in causal inference, ML systems, and AI Agent here:  
-🔗 [Medium Articles](https://medium.com/@ansel-lin)   
+- **MLOps:** Vertex AI Pipelines, KFP, MLflow, drift detection, GitHub Actions, Docker
+- **AI agents:** LangGraph, MCP, GCP ADK, AWS AgentCore, RAG
+- **ML & causal inference:** LightGBM, scikit-learn, uplift modeling, econml, recommender systems, A/B testing, difference-in-differences, synthetic control
+- **Data:** Python, SQL, BigQuery, DuckDB, pandas
 
 ---
 
-### ✉️ Let's Connect
+### 🌍 About me
 
-📫 [LinkedIn](https://www.linkedin.com/in/ansel-lin/)  
-📬 [Medium](https://medium.com/@ansel-lin)  
-🌱 Always open to meaningful conversations in product data science, causal inference, and GenAI.
+- Senior Data Scientist at ASUS, building ML products used across 40+ global e-commerce sites
+- Before that: fake-account detection at Taiwan AI Labs, NLP and sales analytics at KGI Life Insurance
+- Master's in Economics, National Taiwan University
+- Open to relocation
 
-> “Great models don’t just predict — they help people decide.”
+### ✉️ Contact
+
+[LinkedIn](https://www.linkedin.com/in/ansel-lin/) · [Medium](https://medium.com/@ansel-lin)
