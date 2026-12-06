@@ -14,8 +14,8 @@ The first four run end to end on a laptop with synthetic data, with every design
 | [**campaign-audience-agent**](https://github.com/ansel-lin-global/campaign-audience-agent) | A LangGraph agent that turns a marketer's campaign brief into sized, sendable audiences: parallel hypothesis sources, agent-to-agent negotiation with a text-to-SQL agent, human-in-the-loop refinement. |
 | [**email-uplift-model**](https://github.com/ansel-lin-global/email-uplift-model) | Uplift modeling that knows when not to trust itself: S/T/X/DR/R learners and a causal forest, a calibrated signal test for sparse outcomes, and a gate that says "send to all", "send to none" or "this test can't tell". |
 | [**cross-sell-recommender**](https://github.com/ansel-lin-global/cross-sell-recommender) | Item-based collaborative filtering in SQL for cross-category recommendations, an offline backtest that doesn't reward popularity, and quasi-experiments to judge it without a randomized test. |
-| [**growth_experiment_copilot**](https://github.com/ansel-lin-global/growth_experiment_copilot) | An AI copilot for A/B test design and analysis. The statistics are deterministic Python; the LLM only plans and explains. |
 | [**synthetic-control-toolkit**](https://github.com/ansel-lin-global/synthetic-control-toolkit) | Augmented synthetic control with covariate balancing and placebo tests, for measuring impact when an A/B test isn't possible. |
+| [**growth_experiment_copilot**](https://github.com/ansel-lin-global/growth_experiment_copilot) | An AI copilot for A/B test design and analysis. The statistics are deterministic Python; the LLM only plans and explains. |
 
 ---
 
