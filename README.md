@@ -1,6 +1,6 @@
 ### Hi, I'm Ansel 👋
 
-Senior Data Scientist building end-to-end machine learning for global e-commerce: from the model, to the MLOps loop that keeps it right after it ships, to the AI agents people use to act on it. I care less about a better offline score and more about whether a model should change, and whether the people relying on it can trust the answer.
+I'm a senior data scientist in machine learning and AI agent development, building for global e-commerce. I tend to keep watching a model after it ships, not just build it: whether it's stable, whether it's used, and whether it's actually making a difference. At ASUS I rebuilt an inherited email-targeting model on Vertex AI Pipelines with drift detection, CI/CD, and a promotion gate with human approval, achieving 3x verified buyer capture.
 
 ---
 
@@ -21,10 +21,10 @@ The first four run end to end on a laptop with synthetic data, with every design
 
 ### 🛠️ What I work with
 
-- **MLOps:** Vertex AI Pipelines, KFP, MLflow, drift detection, GitHub Actions, Docker
-- **AI agents:** LangGraph, MCP, GCP ADK, AWS AgentCore, RAG
-- **ML & causal inference:** LightGBM, scikit-learn, uplift modeling, econml, recommender systems, A/B testing, difference-in-differences, synthetic control
-- **Data:** Python, SQL, BigQuery, DuckDB, pandas
+- **Programming:** Python, SQL, Pandas
+- **ML & GenAI:** Machine Learning, Recommender Systems, Personalization, Uplift Modeling, LightGBM, XGBoost, CatBoost, Scikit-learn, Statistical Modeling, Causal Inference (Synthetic Control, Difference-in-Differences), Generative AI, LLM, RAG, AI Agents, LangGraph
+- **Cloud & MLOps:** MLOps, MLflow, KFP, Drift Detection, GCP (Vertex AI, Vertex AI Pipelines, BigQuery, Cloud Run), AWS (Personalize, AgentCore, SageMaker, Athena, Lambda), GCP ADK, GitHub Actions, Docker
+- **Analytics:** Experimentation, A/B Testing, Power Analysis, Product Analytics, Tableau, Looker Studio
 
 ---
 
